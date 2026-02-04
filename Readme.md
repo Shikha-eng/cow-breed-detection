@@ -33,5 +33,14 @@ This project detects cows in a video and classifies their breed using a deep lea
 ## ✨ Output
 The system generates a video with detected cows and predicted breeds.
 
+## Model Download
+Download the trained model from:
+https://drive.google.com/file/d/10jOyHhPViTVDZnTW2y9zadg0kQAWqRKx/view?usp=drive_link
+
+Place it inside:
+project/model/
+
+
 ## 👤 Author
-Your Name
+Shikha Yadav
+
